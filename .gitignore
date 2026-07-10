@@ -1,0 +1,14 @@
+# Dependency directories
+node_modules/
+
+# Logs
+src/logs
+*.log
+
+# dotenv environment variable files
+.env
+.env.*
+!.env.example
+
+# Uploads
+uploads/
